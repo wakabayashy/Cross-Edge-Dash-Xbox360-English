@@ -74,7 +74,7 @@ Please include a screenshot when possible, the location or event, what you were 
 ## Links
 
 - **RetroGameTalk project thread:** [Cross Edge Dash — Xbox 360 (Enhanced Version, Official PS3 Translation)](https://retrogametalk.com/threads/english-translation-cross-edge-dash-xbox-360-enhanced-version-official-ps3-translation.71908/)
-- **Discord:** https://discord.gg/qf33SZmpn
+- **Discord:** https://discord.gg/BF7cZzXt3U
 - **GitHub profile:** https://github.com/wakabayashy
 
 No public patch download is announced in this repository at this time.
