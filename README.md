@@ -2,7 +2,9 @@
 
 An English translation project for **Cross Edge Dash** on **Xbox 360**, using the official English PlayStation 3 localization for the original content shared with Cross Edge.
 
-> **Current status: Private Beta testing in progress.**
+> **Current status: Public Release v1.0 (R307) — December 25, 2026.**
+
+[Download v1.0](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/tag/v1.0)
 
 ## About the Project
 
@@ -37,39 +39,25 @@ Porting an existing localization between PlayStation 3 and Xbox 360 requires mor
 
 The project involves adapting and integrating the official translated content, identifying Xbox 360-exclusive Japanese material, and checking that text and events display correctly during gameplay.
 
-## Current Progress
+## Public Release v1.0 (R307)
 
-- **Platform:** Xbox 360 (Japanese release)
-- **Shared original content:** Official English PS3 localization
-- **Xbox 360-exclusive Japanese content:** AI-assisted English translation
-- **Current status:** Private Beta testing in progress
-- **Beta access:** Available on request through Discord
-- **Public release:** Not announced
+Three beta testers have completed the game. The release includes the official PS3 English localization port, AI-assisted translation of Xbox 360-exclusive content, improved interface readability, DLC costume portrait fixes and quick reset fixes.
 
-The project is in Beta and should not be considered a final, bug-free release.
+## Installation
 
-## Beta Testing
+1. Download and extract the [v1.0 patch](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/tag/v1.0).
+2. Run INSTALL.bat and select your clean extracted Japanese game (Title ID 494607D7).
+3. Wait for installation to finish and launch the patched default.xex.
 
-Invited testers are helping check the game in real gameplay conditions.
+The package includes ten XDelta patches, SHA-256 verification and installation progress. No external TOML is required. Disable older Cross Edge DASH Xenia patches when using this release.
 
-Useful testing areas include:
+Xenia gameplay has been tested; full testing of the final installer and physical RGH/JTAG hardware validation remain pending.
 
-- Main story progression and dialogue.
-- Events and character interactions.
-- Menus, character information and interface text.
-- Battles, items and equipment.
-- The exclusive Coliseum mode.
-- Xbox 360-specific content.
-- Remaining Japanese text.
-- Translation consistency and terminology.
-- Text overflow, alignment and graphical issues.
-- Crashes, freezes or broken events.
+ZIP SHA-256: `D74068147A0FB3646D7F4E0CA5455624B110C0C4FC82C4C2F2010AD927CBF20D`.
 
-### Reporting Issues
+## Reporting Issues
 
-Please include a screenshot when possible, the location or event, what you were doing, and whether the issue can be reproduced.
-
-**Beta access is private and available on request.** Contact wakabayashy through my Discord server. Access can be authorized individually.
+Please include screenshots, location, reproduction steps and platform when reporting issues. Thanks to all beta testers.
 
 ## Links
 
@@ -77,7 +65,7 @@ Please include a screenshot when possible, the location or event, what you were 
 - **Discord:** https://discord.gg/BF7cZzXt3U
 - **GitHub profile:** https://github.com/wakabayashy
 
-No public patch download is announced in this repository at this time.
+[Public v1.0 release](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/tag/v1.0)
 
 ## Credits
 
