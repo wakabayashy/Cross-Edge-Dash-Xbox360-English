@@ -43,7 +43,18 @@ The project involves adapting and integrating the official translated content, i
 
 Three beta testers have completed the game. The release includes the official PS3 English localization port, AI-assisted translation of Xbox 360-exclusive content, improved interface readability, DLC costume portrait fixes and quick reset fixes.
 
-## Installation
+## Installation — Recommended single XDelta patch
+
+1. Download [Cross_Edge_DASH_English_v1.0_ISO.xdelta](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/download/v1.0/Cross_Edge_DASH_English_v1.0_ISO.xdelta).
+2. Open Delta Patcher and select a clean original Japanese Cross Edge DASH Xbox 360 ISO (Title ID 494607D7).
+3. Select the downloaded XDelta patch and apply it.
+4. Use the resulting patched ISO, or extract it if required by your platform.
+
+No manual XEX or TOML modifications are required. Disable older Cross Edge DASH Xenia patches.
+
+This is a simplified installation method for the existing v1.0 (R307) translation. End-to-end validation of the new ISO patch and physical console compatibility have not been independently confirmed here.
+
+### Alternative installation — legacy ZIP package
 
 1. Download and extract the [v1.0 patch](https://github.com/wakabayashy/Cross-Edge-Dash-Xbox360-English/releases/tag/v1.0).
 2. Run INSTALL.bat and select your clean extracted Japanese game (Title ID 494607D7).
@@ -53,7 +64,7 @@ The package includes ten XDelta patches, SHA-256 verification and installation p
 
 Xenia gameplay has been tested; full testing of the final installer and physical RGH/JTAG hardware validation remain pending.
 
-ZIP SHA-256: `D74068147A0FB3646D7F4E0CA5455624B110C0C4FC82C4C2F2010AD927CBF20D`.
+Legacy ZIP SHA-256: `D74068147A0FB3646D7F4E0CA5455624B110C0C4FC82C4C2F2010AD927CBF20D`.
 
 ## Reporting Issues
 
